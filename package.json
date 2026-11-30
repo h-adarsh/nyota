@@ -6,7 +6,7 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/h-adarsh/nyota-multi-event-rsvp-and-headcount-web-platform.git"
+    "url": "https://github.com/h-adarsh/nyota.git"
   },
   "workspaces": [
     "server",

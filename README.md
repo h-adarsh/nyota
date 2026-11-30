@@ -73,8 +73,8 @@ Ensure you have **Node.js (v20+ LTS)** and **Docker Desktop** installed. In your
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/h-adarsh/nyota-multi-event-rsvp-and-headcount-web-platform.git
-cd nyota-multi-event-rsvp-and-headcount-web-platform
+git clone https://github.com/h-adarsh/nyota.git
+cd nyota
 
 # 2. Start local MySQL database container
 docker run -d --name nyota-mysql -p 3306:3306 \
@@ -188,8 +188,8 @@ Follow these technical instructions to clone the repository, configure local wor
 ### Step 1: Clone the Repository & Install Dependencies
 
 ```bash
-git clone https://github.com/h-adarsh/nyota-multi-event-rsvp-and-headcount-web-platform.git
-cd nyota-multi-event-rsvp-and-headcount-web-platform
+git clone https://github.com/h-adarsh/nyota.git
+cd nyota
 npm install
 ```
 
