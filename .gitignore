@@ -40,3 +40,6 @@ yarn-error.log*
 **/*.md
 !README.md
 !**/README.md
+
+# Database dumps & backups
+*.sql
